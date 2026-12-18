@@ -16,7 +16,7 @@ FROM node:26.15.0-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b
 # renovate: datasource=npm depName=@bitbonsai/mcpvault
 ARG MCPVAULT_VERSION=0.18.9
 # renovate: datasource=npm depName=supergateway
-ARG SUPERGATEWAY_VERSION=4.4.0
+ARG SUPERGATEWAY_VERSION=4.5.0
 
 LABEL org.opencontainers.image.source="https://github.com/dapperdivers/containers" \
       org.opencontainers.image.description="MCPVault served over Streamable HTTP by supergateway, non-root" \
