@@ -14,7 +14,7 @@
 FROM node:26.15.1-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33
 
 # renovate: datasource=npm depName=@bitbonsai/mcpvault
-ARG MCPVAULT_VERSION=0.18.9
+ARG MCPVAULT_VERSION=0.20.0
 # renovate: datasource=npm depName=supergateway
 ARG SUPERGATEWAY_VERSION=4.5.0
 
